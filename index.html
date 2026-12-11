@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مكتبة العقدين | قرطاسية، هدايا وعطور، إكسسوارات الهواتف</title>
+<meta name="description" content="مكتبة العقدين: قرطاسية ومستلزمات مدرسية، هدايا وعطور، إكسسوارات الهواتف وفليكسي.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#ffc800;--orange:#ff8a00;--red:#c8102e;--ink:#24212b;--muted:#716d7b;--paper:#f7f7fa;--shadow:0 14px 34px rgba(30,22,48,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Cairo,Tahoma,sans-serif;background:var(--paper);color:var(--ink)}a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.container{width:min(1180px,calc(100% - 32px));margin:auto}
+.announcement{background:var(--red);color:#fff;text-align:center;padding:9px 16px;font-size:14px;font-weight:700}
+header{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-size:22px;font-weight:900;color:var(--red);white-space:nowrap}
+.brand-mark{display:grid;place-items:center;width:43px;height:43px;border-radius:13px;background:var(--yellow);font-size:22px}
+.menu{display:flex;gap:22px;font-size:14px;font-weight:700}.menu a:hover{color:var(--orange)}
+.nav-actions{display:flex;gap:10px;align-items:center}
+.icon-button,.primary-button,.outline-button{border:0;font-weight:800;border-radius:12px;transition:.2s}
+.icon-button{width:42px;height:42px;background:#f3f1f6;font-size:18px;position:relative}
+.cart-count{display:none;position:absolute;left:-4px;top:-5px;width:19px;height:19px;border-radius:50%;background:var(--red);color:#fff;font-size:11px;place-items:center}
+.primary-button{display:inline-flex;justify-content:center;align-items:center;gap:8px;background:var(--yellow);color:#241d00;padding:12px 19px;box-shadow:0 8px 18px rgba(255,200,0,.25)}
+.primary-button:hover{transform:translateY(-2px);background:#ffd72f}
+.outline-button{display:inline-flex;align-items:center;padding:10px 14px;background:#fff;color:var(--red);border:1px solid #f0d5da}
+.hero{padding:55px 0;background:radial-gradient(circle at 13% 8%,rgba(255,200,0,.32),transparent 25%),radial-gradient(circle at 87% 78%,rgba(200,16,46,.12),transparent 25%),#fff}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:45px}
+.hero h1{margin:0 0 15px;font-size:clamp(30px,5vw,54px);line-height:1.3}.hero h1 span{color:var(--red)}
+.hero p{color:var(--muted);line-height:2;max-width:600px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.services{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.services span{background:#fff6cc;border-radius:99px;padding:5px 12px;font-size:13px;font-weight:700}
+.hero-image{aspect-ratio:1;max-height:440px;overflow:hidden;border:9px solid #fff;border-radius:30px;box-shadow:var(--shadow);transform:rotate(-2deg)}
+.hero-image img{width:100%;height:100%;object-fit:cover;object-position:top}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-26px;position:relative;z-index:2}
+.benefit{background:#fff;border-radius:18px;padding:19px;box-shadow:var(--shadow);display:flex;align-items:center;gap:13px}
+.benefit-icon{width:45px;height:45px;border-radius:14px;display:grid;place-items:center;background:#fff6cc;font-size:22px}
+.benefit strong{display:block;font-size:14px}.benefit small{color:var(--muted);font-size:12px}
+section{padding:64px 0}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px;flex-wrap:wrap}
+.eyebrow{margin:0 0 5px;color:var(--orange);font-weight:800;font-size:13px}.section-heading h2{margin:0;font-size:clamp(24px,3vw,34px)}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.category{padding:21px 13px;border:0;border-radius:18px;background:#fff;box-shadow:0 7px 20px rgba(25,18,36,.06);color:var(--ink);transition:.2s}
+.category:hover,.category.active{color:#fff;background:var(--red);transform:translateY(-4px)}
+.category .emoji{display:block;font-size:30px;margin-bottom:9px}.category b{font-size:14px}.category small{display:block;opacity:.7;font-size:12px}
+.products-area{background:#fff}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.product{background:#fff;overflow:hidden;border:1px solid #ece9ef;border-radius:19px;transition:.25s;display:flex;flex-direction:column}
+.product:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.product-image{position:relative;aspect-ratio:1;overflow:hidden;background:#f2f0f4}
+.product-image img{width:100%;height:100%;object-fit:cover;transition:.35s}.product:hover .product-image img{transform:scale(1.06)}
+.product-info{padding:15px;display:flex;flex-direction:column;flex:1}.product-category{color:var(--orange);font-size:12px;font-weight:800}
+.product h3{font-size:15px;margin:6px 0 10px;flex:1}.product-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.price{color:var(--red);font-size:17px;font-weight:900}.price small{color:var(--muted);font-size:12px;font-weight:600}
+.add-button{border:0;background:#fdecef;color:var(--red);width:40px;height:40px;border-radius:10px;font-size:20px;font-weight:bold}.add-button:hover{background:var(--red);color:#fff}
+.showcase{display:grid;grid-template-columns:1fr 1fr;border-radius:28px;overflow:hidden;color:#fff;background:var(--red)}
+.showcase-content{padding:52px;background:radial-gradient(circle at 15% 10%,rgba(255,200,0,.45),transparent 30%),var(--red)}
+.showcase-content h2{font-size:clamp(26px,4vw,40px);margin:0 0 13px}.showcase-content p{line-height:2;color:#fde7ea}
+.showcase-image img{width:100%;height:100%;object-fit:cover;display:block}
+footer{color:#e9e3ee;background:#1e1418;padding:45px 0 20px}.footer-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:35px;padding-bottom:30px}
+footer h3{margin-top:0;color:var(--yellow)}footer p,footer a{color:#cfc3c6;line-height:2;font-size:14px}footer a:hover{color:#fff}
+.footer-links{display:flex;flex-direction:column;gap:7px}.copyright{border-top:1px solid rgba(255,255,255,.13);padding-top:18px;text-align:center;color:#b9aaae;font-size:12px}
+.overlay{position:fixed;inset:0;background:rgba(20,10,15,.5);z-index:40;display:none}.overlay.on{display:block}
+.drawer{position:fixed;top:0;bottom:0;left:0;width:min(390px,100%);background:#fff;z-index:50;transform:translateX(-102%);transition:.25s;display:flex;flex-direction:column;padding:18px}.drawer.on{transform:none}
+.drawer-head{display:flex;justify-content:space-between;align-items:center}.close{border:0;background:#f3f1f6;width:36px;height:36px;border-radius:10px}
+.items{flex:1;overflow:auto}.item{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #eee}.item img{width:56px;height:56px;border-radius:10px;object-fit:cover}.item div{flex:1;font-size:14px}
+.qty{display:flex;gap:6px;align-items:center}.qty button{width:28px;height:28px;border:1px solid #ddd;background:#fff;border-radius:8px}
+.form{display:grid;gap:8px}.form input{height:42px;border:1px solid #ddd;border-radius:10px;padding:0 12px;font:inherit}
+.toast{position:fixed;bottom:20px;left:20px;transform:translateY(140px);background:#1e1418;color:#fff;padding:13px 19px;border-radius:12px;transition:.3s;z-index:60;font-size:14px}.toast.show{transform:none}
+@media(max-width:850px){.menu{display:none}.hero-grid,.showcase{grid-template-columns:1fr}.hero-image{order:-1;transform:none}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr)}.benefits{grid-template-columns:1fr}.showcase-image{height:300px}.footer-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.nav-actions .primary-button{display:none}.products{gap:10px}.product-info{padding:11px}.product h3{font-size:13px}.showcase-content{padding:32px 24px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div class="announcement">✨ قرطاسية • هدايا وعطور • إكسسوارات الهواتف • فليكسي — كل شيء في مكان واحد</div>
+<header><div class="container nav"><a href="#home" class="brand"><span class="brand-mark">📚</span>مكتبة العقدين</a>
+<nav class="menu"><a href="#home">الرئيسية</a><a href="#categories">الأقسام</a><a href="#products">المنتجات</a><a href="#contact">تواصل معنا</a></nav>
+<div class="nav-actions"><button class="icon-button" onclick="toggleCart(true)" aria-label="السلة">🛒<span class="cart-count" id="cartCount">0</span></button>
+<a class="primary-button" target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=61568411240852">صفحة فيسبوك</a></div></div></header>
+<main><section class="hero" id="home"><div class="container hero-grid"><div>
+<p class="eyebrow">أهلاً بكم في مكتبة العقدين</p><h1>كل ما تحتاجه <span>للدراسة والهدايا</span> في مكان واحد</h1>
+<p>قرطاسية ومستلزمات مدرسية، مقالم ومحافظ، ساعات، عطور وهدايا مميزة، مع خدمات إكسسوارات الهواتف والفليكسي.</p>
+<div class="services"><span>✏️ قرطاسية</span><span>🎁 هدايا وعطور</span><span>📱 إكسسوارات الهواتف</span><span>💳 فليكسي</span></div>
+<div class="hero-buttons"><a class="primary-button" href="#products">تصفح المنتجات ←</a><a class="outline-button" target="_blank" rel="noopener" href="https://maps.app.goo.gl/TKrcBS5GncL8ZmYi8">📍 موقع المحل</a></div></div>
+<div class="hero-image"><img src="assets/img1.webp" alt="واجهة محل مكتبة العقدين"></div></div></section>
+<div class="container benefits"><div class="benefit"><div class="benefit-icon">📚</div><div><strong>تشكيلة واسعة</strong><small>قرطاسية، هدايا، عطور وأكثر</small></div></div>
+<div class="benefit"><div class="benefit-icon">💰</div><div><strong>أسعار مناسبة</strong><small>كراريس ابتداءً من 30 د.ج</small></div></div>
+<a class="benefit" target="_blank" rel="noopener" href="https://maps.app.goo.gl/TKrcBS5GncL8ZmYi8"><div class="benefit-icon">📍</div><div><strong>زورونا في المحل</strong><small>اضغط لفتح الخريطة</small></div></a></div>
+<section id="categories"><div class="container"><div class="section-heading"><div><p class="eyebrow">تسوق حسب القسم</p><h2>اكتشف أقسامنا</h2></div></div><div class="categories" id="cats"></div></div></section>
+<section class="products-area" id="products"><div class="container"><div class="section-heading"><div><p class="eyebrow">مختارات مكتبة العقدين</p><h2 id="ttl">كل المنتجات</h2></div>
+<a class="outline-button" target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=61568411240852">شاهد المزيد على فيسبوك</a></div><div class="products" id="grid"></div></div></section>
+<section><div class="container showcase"><div class="showcase-content"><p class="eyebrow" style="color:#ffe272">تشكيلة متجددة دائماً</p><h2>زوروا مكتبة العقدين واكتشفوا المزيد</h2>
+<p>تابعوا صفحتنا على فيسبوك للاطلاع على المنتجات الجديدة والعروض وكل مستلزمات المدرسة والهدايا.</p>
+<a class="primary-button" target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=61568411240852">تابعنا على فيسبوك</a></div><div class="showcase-image"><img src="assets/img2.webp" alt="مكتبة العقدين" loading="lazy"></div></div></section></main>
+<footer id="contact"><div class="container footer-grid"><div><h3>مكتبة العقدين</h3><p>وجهتكم للقرطاسية والمستلزمات المدرسية، الهدايا والعطور، إكسسوارات الهواتف والفليكسي.</p></div>
+<div><h3>روابط سريعة</h3><div class="footer-links"><a href="#products">المنتجات</a><a href="#categories">الأقسام</a><a target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=61568411240852">فيسبوك</a></div></div>
+<div><h3>تواصل وزيارة</h3><div class="footer-links"><a target="_blank" rel="noopener" href="https://maps.app.goo.gl/TKrcBS5GncL8ZmYi8">📍 افتح موقع المحل على الخريطة</a><a target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=61568411240852">💬 راسلنا عبر فيسبوك</a></div></div></div>
+<div class="container copyright">© <span id="yr"></span> مكتبة العقدين — جميع الحقوق محفوظة</div></footer>
+<div class="overlay" id="ov" onclick="toggleCart(false)"></div>
+<aside class="drawer" id="drawer" aria-label="السلة"><div class="drawer-head"><h3>سلة المشتريات</h3><button class="close" onclick="toggleCart(false)" aria-label="إغلاق">✕</button></div>
+<div class="items" id="items"></div><div class="form"><input id="nm" placeholder="الاسم"><input id="ph" type="tel" placeholder="رقم الهاتف">
+<button class="primary-button" onclick="sendOrder()">إرسال الطلب عبر فيسبوك</button></div></aside>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const FB="https://www.facebook.com/profile.php?id=61568411240852";
+// p: السعر بالدينار (null = عند الطلب)
+const P=[{"n": "مقلمة الفراشات", "c": "مقالم", "p": null, "img": "assets/img3.webp"}, {"n": "طقم أقلام جل Hauser XO – 12 لون", "c": "أقلام", "p": null, "img": "assets/img4.webp"}, {"n": "أقلام جل Hauser XO ألوان باستيل", "c": "أقلام", "p": null, "img": "assets/img5.webp"}, {"n": "مقلمة Algo وردية", "c": "مقالم", "p": null, "img": "assets/img6.webp"}, {"n": "مقلمة رائد الفضاء متعددة الجيوب", "c": "مقالم", "p": null, "img": "assets/img7.webp"}, {"n": "محفظة مدرسية SM Baby – 5 ألوان", "c": "محافظ مدرسية", "p": null, "img": "assets/img8.webp"}, {"n": "ساعة Wheeler رجالية مع علبة", "c": "ساعات", "p": null, "img": "assets/img9.webp"}, {"n": "ساعات رجالية ونسائية مع علبة هدية", "c": "ساعات", "p": null, "img": "assets/img10.webp"}, {"n": "عطور وأطقم هدايا", "c": "عطور", "p": null, "img": "assets/img11.webp"}, {"n": "هدية مضيئة بأضواء LED", "c": "هدايا", "p": null, "img": "assets/img12.webp"}, {"n": "وردة مضيئة في علبة هدية", "c": "هدايا", "p": null, "img": "assets/img13.webp"}, {"n": "مجسم كرة أرضية كريستال", "c": "ديكور", "p": null, "img": "assets/img14.webp"}, {"n": "زجاجة الأمواج الديكورية", "c": "ديكور", "p": null, "img": "assets/img15.webp"}, {"n": "مستحضرات العناية بالبشرة", "c": "تجميل", "p": null, "img": "assets/img16.webp"}];
+const G={"قرطاسية":["أقلام"],"حقائب ومقلمات":["مقالم","محافظ مدرسية"],"هدايا وعطور":["عطور","هدايا","ديكور","تجميل"],"ساعات":["ساعات"]};
+const E={"الكل":"🛍️","قرطاسية":"✏️","حقائب ومقلمات":"🎒","هدايا وعطور":"🎁","ساعات":"⌚"};
+const $=i=>document.getElementById(i),cart={};let cur="الكل";
+const grp=c=>Object.keys(G).find(g=>G[g].includes(c))||"هدايا وعطور";
+function cats(){$("cats").innerHTML=["الكل",...Object.keys(G)].map(g=>`<button class="category ${g==cur?"active":""}" onclick="filterProducts('${g}')"><span class="emoji">${E[g]}</span><b>${g=="الكل"?"كل المنتجات":g}</b><small>${g=="الكل"?P.length:P.filter(x=>grp(x.c)==g).length} منتج</small></button>`).join("")}
+function render(){cats();$("ttl").textContent=cur=="الكل"?"كل المنتجات":cur;
+$("grid").innerHTML=P.map((x,k)=>({...x,k})).filter(x=>cur=="الكل"||grp(x.c)==cur).map(x=>`<article class="product"><div class="product-image"><img loading="lazy" src="${x.img}" alt="${x.n}"></div>
+<div class="product-info"><span class="product-category">${x.c}</span><h3>${x.n}</h3><div class="product-bottom"><span class="price">${x.p?x.p+' <small>د.ج</small>':'متوفر <small>السعر عند الطلب</small>'}</span>
+<button class="add-button" onclick="addToCart(${x.k})" aria-label="أضف ${x.n} إلى السلة">+</button></div></div></article>`).join("")}
+function filterProducts(g){cur=g;render();$("products").scrollIntoView({behavior:"smooth"})}
+function addToCart(k){cart[k]=(cart[k]||0)+1;drawCart();showToast(`تمت إضافة "${P[k].n}" إلى السلة`)}
+function qty(k,d){cart[k]+=d;if(cart[k]<1)delete cart[k];drawCart()}
+function drawCart(){const ks=Object.keys(cart),n=ks.reduce((s,k)=>s+cart[k],0),c=$("cartCount");c.textContent=n;c.style.display=n?"grid":"none";let t=0;
+$("items").innerHTML=ks.length?ks.map(k=>{const x=P[k];if(x.p)t+=x.p*cart[k];return`<div class="item"><img src="${x.img}" alt=""><div><b>${x.n}</b><br>${x.p?x.p*cart[k]+" د.ج":"السعر عند الطلب"}</div><div class="qty"><button onclick="qty(${k},-1)">−</button>${cart[k]}<button onclick="qty(${k},1)">+</button></div></div>`}).join("")+(t?`<p><b>المجموع: ${t} د.ج</b></p>`:""):"<p>السلة فارغة حالياً.</p>";return t}
+function toggleCart(o){$("drawer").classList.toggle("on",o);$("ov").classList.toggle("on",o)}
+function sendOrder(){const ks=Object.keys(cart);if(!ks.length)return showToast("السلة فارغة");if(!$("nm").value.trim()||!$("ph").value.trim())return showToast("أدخل الاسم ورقم الهاتف");
+const m=`طلب جديد — مكتبة العقدين\nالاسم: ${$("nm").value}\nالهاتف: ${$("ph").value}\n`+ks.map(k=>`• ${P[k].n} × ${cart[k]}`).join("\n");
+navigator.clipboard&&navigator.clipboard.writeText(m).catch(()=>{});showToast("تم نسخ الطلب، الصقه في رسالة على صفحتنا");setTimeout(()=>window.open(FB,"_blank"),900)}
+function showToast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(window.tt);window.tt=setTimeout(()=>t.classList.remove("show"),3000)}
+document.addEventListener("keydown",e=>{if(e.key=="Escape")toggleCart(false)});$("yr").textContent=new Date().getFullYear();render();drawCart();
+</script></body></html>
